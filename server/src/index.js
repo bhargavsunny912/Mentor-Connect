@@ -8,7 +8,7 @@ import authRoutes from './routes/authRoutes.js';
 import userRoutes from './routes/userRoutes.js';
 
 // Load environment variables
-dotenv.config();
+dotenv.config({quiet:true});
 
 // Initialize express app
 const app = express();
